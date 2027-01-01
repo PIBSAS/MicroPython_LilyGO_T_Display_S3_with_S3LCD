@@ -104,7 +104,7 @@ jobs:
         cp -r ESP32_GENERIC_S3_N16R8 micropython/ports/esp32/boards/
     
     - name: Copiar tabla de particiones personalizada
-      if: true
+      if: false
       run: |
         cp "$GITHUB_WORKSPACE/ESP32_GENERIC_S3_N16R8/partitions-16MiB.csv" "$GITHUB_WORKSPACE/micropython/ports/esp32/partitions-16MiB.csv"
     
